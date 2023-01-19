@@ -1,0 +1,1 @@
+Não filosofamos apenas uma vez
