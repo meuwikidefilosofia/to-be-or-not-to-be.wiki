@@ -1,1 +1,1 @@
-Não filosofamos apenas uma vez
+Não filosofamos uma vez ou outra, mas de modo constante, pois  
